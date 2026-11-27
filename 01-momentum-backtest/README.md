@@ -89,6 +89,6 @@ Outputs: a printed performance table, `momentum_backtest.png` (chart) and `backt
 
 ## Next
 
-[Monte Carlo Risk Simulator.](02-monte-carlo)
+[Module 2: Monte Carlo Risk Simulator.](02-monte-carlo)
 
 *Educational project, not investment advice.*
