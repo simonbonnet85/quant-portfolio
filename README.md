@@ -5,7 +5,7 @@ A series of small, transparent quantitative-finance projects, built one module a
 | # | Module | Status |
 |---|--------|--------|
 | 01 | [Momentum Strategy Backtest](01-momentum-backtest/) | Done |
-| 02 | Monte Carlo Risk Simulator | Planned |
+| 02 | [Monte Carlo Risk Simulator](02-monte-carlo-simulator) | Done |
 | 03 | Mean-Reversion Pairs Strategy | Planned |
 | 04 | Efficient Frontier Portfolio Optimiser | Planned |
 
